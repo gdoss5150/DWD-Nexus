@@ -1,0 +1,11 @@
+[
+  {"name":"DRIP Studio","status":"Available","repo":"dwd-drip-visualizer6.3","description":"Build a cover, portrait and wide-shot prompt from the same character and scene. Use the standalone HTML file offline."},
+  {"name":"Doughjo Reborn","status":"Design","repo":null,"description":"A proposed mobile workspace for collaborating with multiple models and resuming interrupted work."},
+  {"name":"Ghostwriter","status":"Prototype","repo":null,"description":"A songwriting workspace for drafting verses and organizing saved lyrics."},
+  {"name":"Developer Hub","status":"Prototype","repo":null,"description":"Experimenting with filters and shortlists for developer opportunities. Listings are sample data."},
+  {"name":"Research Lab","status":"Design","repo":null,"description":"A proposed home for reproducible experiments, methods and limitations."},
+  {"name":"SDKs and UI","status":"Prototype","repo":"Dwd-Visualizer-","description":"The linked Python generator is an earlier prompt engine. Shared interface components are under evaluation."},
+  {"name":"Living Brain","status":"Design","repo":null,"description":"A proposed way to carry project decisions and exact artifact versions across model changes, subject to permissions."},
+  {"name":"Scene builder","status":"Legacy","repo":"EMERGENT","description":"A separate React visualizer with lens, wheel and wardrobe controls. Use DRIP Studio for the current offline experience."},
+  {"name":"DeFooocus","status":"Separate fork","repo":"DeFooocus","description":"An upstream-derived image interface with its own dependencies and GPLv3 license. Review dependency risks before running it."}
+]

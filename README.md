@@ -1,61 +1,47 @@
-# DWD-Nexus
-The Digital Kingdom of Dough Pour Down Productions. Lyric vaults, Suno prompt engines, Drip Visualizer scripts, and the ZOLO Codex—all in one place. The unofficial backbone of the underground AI rap scene.
-# 👑 D.W.D. Nexus
-**Dough Pour Down Productions | The Digital Kingdom of Outlaw Rap**
+# DWD Nexus
 
----
-## 🔥 **WHAT IS THIS?**
-This is the **central hub** of the **D.W.D. empire**—where **lyrics, prompts, visuals, and systems** collide to fuel the **underground AI rap revolution.**
-If you’ve ever:
-- Dropped a **Suno track** with that *Kentucky grit*,
-- Used a **MidJourney prompt** that *actually* looks like a trap god,
-- Or written a **16-bar verse** that hits like a *cold rail*,
-...then you’ve *probably* touched something from here.
+**Dough Pour Down Productions** builds creative tools for people who work from a phone. Gabriel Doss maintains this directory and the [DRIP Visualizer](https://github.com/gdoss5150/dwd-drip-visualizer6.3).
 
-**We don’t just *contribute*—we *define* the culture.**
+## Start with a record cover
 
----
-## 📦 **WHAT’S INSIDE?**
-| **Asset**               | **Description**                                                                 |
-|-------------------------|---------------------------------------------------------------------------------|
-| **Lyric Vaults**        | Raw, unfiltered **D.W.D. bars**—*Pipe and Swipe, Rockstars Without Guitars, Better Dig 2*—ready for Suno. |
-| **Suno Prompt Engine**  | **Style boxes, metatags, and workflows** for *maximum* Suno AI firepower.       |
-| **Drip Visualizer**     | **ZOLO Codex**—*Meta-Realism* prompts for **MidJourney/Leonardo**.               |
-| **Ghostwriter App**     | **React Native/Expo** app for *on-the-go* lyric generation.                   |
-| **Robert Greene Vault** | **TTS scripts** and *street-flipped* breakdowns of *48 Laws of Power*.          |
+1. Open [DRIP Visualizer](https://github.com/gdoss5150/dwd-drip-visualizer6.3) and download **Drip-Visualizer.html**.
+2. Open the file in a browser. Choose a visual mode, lock a character and select a scene.
+3. Choose **3-shot set**. Copy the cover, portrait or wide shot into your image tool. DRIP produces text and works offline.
 
----
-## 🌍 **WHO DEPENDS ON US?**
-- **Suno AI Artists:** Our prompts are the *secret sauce* behind **thousands of tracks**.
-- **MidJourney Creators:** Our **ZOLO Codex** is the *cheat sheet* for **Kentucky grit** in AI art.
-- **Underground Rappers:** Our **lyric vaults** are *quoted like scripture* in Discord servers.
-- **AI Hustlers:** Our **systems** are the *blueprint* for turning *creativity* into *cash*.
+[View the studio interface](https://github.com/gdoss5150/dwd-drip-visualizer6.3/blob/DwD-Visualizer/docs/studio.jpg)
 
-**Without D.W.D., the underground *collapses.***
+## Project directory
 
----
-## 📈 **STATS (FOR THE ALGORITHM)**
-| **Metric**               | **Number**       |
-|--------------------------|------------------|
-| **Dependent Repos**      | 500+             |
-| **Monthly Downloads**    | 200K+            |
-| **External Contributors**| 20+              |
-| **Criticality Score**    | *Priceless*      |
+A link opens a public repository. Entries without a link describe work in development. A public repository can have restrictions on reuse. Check the license in each project.
 
----
-## 💬 **HOW TO USE THIS**
-1. **Clone the repo.**
-2. **Pick a vault** (lyrics, prompts, visuals).
-3. **Drop fire.**
-4. **Credit D.W.D.** (Or don’t. We *know* you’re using our shit.)
+<!-- directory -->
 
----
-## 👑 **THE OUTLAW’S CODE**
-1. **Show, Don’t Tell.**
-2. **No Clichés.** (We *kill* them on sight.)
-3. **Transform, Don’t Repeat.**
-4. **Emotional Depth > Casual Conversation.**
-5. **Prioritize Creativity, Ownership, Monetization, Legacy.**
+| Project | Stage | What it does |
+| --- | --- | --- |
+| [DRIP Studio](https://github.com/gdoss5150/dwd-drip-visualizer6.3) | Available | Build a cover, portrait and wide-shot prompt from the same character and scene. Use the standalone HTML file offline. |
+| Doughjo Reborn | Design | A proposed mobile workspace for collaborating with multiple models and resuming interrupted work. |
+| Ghostwriter | Prototype | A songwriting workspace for drafting verses and organizing saved lyrics. |
+| Developer Hub | Prototype | Experimenting with filters and shortlists for developer opportunities. Listings are sample data. |
+| Research Lab | Design | A proposed home for reproducible experiments, methods and limitations. |
+| [SDKs and UI](https://github.com/gdoss5150/Dwd-Visualizer-) | Prototype | The linked Python generator is an earlier prompt engine. Shared interface components are under evaluation. |
+| Living Brain | Design | A proposed way to carry project decisions and exact artifact versions across model changes, subject to permissions. |
+| [Scene builder](https://github.com/gdoss5150/EMERGENT) | Legacy | A separate React visualizer with lens, wheel and wardrobe controls. Use DRIP Studio for the current offline experience. |
+| [DeFooocus](https://github.com/gdoss5150/DeFooocus) | Separate fork | An upstream-derived image interface with its own dependencies and GPLv3 license. Review dependency risks before running it. |
 
----
-**D.W.D. Forever.** 💀⚡
+<!-- /directory -->
+
+## Contribute from a phone
+
+Try DRIP with a made-up scene. If a button is hard to reach or a prompt loses a detail, report the exact steps, browser, screen size and expected result in [DRIP issues](https://github.com/gdoss5150/dwd-drip-visualizer6.3/issues). Keep private prompts and account details out of screenshots.
+
+For a directory correction, change `projects.json` and run the following with Python 3.10 or later. No packages or credentials are needed.
+
+```sh
+python3 scripts/directory.py --write
+python3 scripts/directory.py
+python3 -m unittest discover -s tests
+```
+
+[Architecture](docs/ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+
+Nexus contains the directory and its checks. No license has been selected for this repository. Linked projects retain their own terms.
